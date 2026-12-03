@@ -6,7 +6,7 @@
 
 	<groupId>io.github.zqxxjs</groupId>
 	<artifactId>ssh-archetype</artifactId>
-	<version>1.0.2</version>
+	<version>1.0.3</version>
 	<packaging>maven-archetype</packaging>
 
 	<name>ssh-archetype</name>
@@ -28,7 +28,7 @@
 			<name>wantao</name>
 			<email>songwantao0908@gmail.com</email>
 			<organization>zqxxjs</organization>
-			<organizationUrl>https://example.com</organizationUrl>
+			<organizationUrl>https://zqxx123.top</organizationUrl>
 		</developer>
 	</developers>
 
